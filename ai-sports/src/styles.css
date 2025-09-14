@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+/* small helper */
+.progress-bg {
+  background: linear-gradient(90deg, rgba(6,182,212,0.12), rgba(99,102,241,0.08));
+}
